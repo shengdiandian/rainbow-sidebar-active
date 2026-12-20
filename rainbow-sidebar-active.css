@@ -1,0 +1,72 @@
+@keyframes claude-mom-rainbow-sidebar-flow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+:root {
+  --cmr-flow-1: #ff3b6b;
+  --cmr-flow-2: #ff9f1c;
+  --cmr-flow-3: #f5c400;
+  --cmr-flow-4: #22c55e;
+  --cmr-flow-5: #06b6d4;
+  --cmr-flow-6: #6366f1;
+  --cmr-flow-7: #d946ef;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cmr-flow-1: #ff6b85;
+    --cmr-flow-2: #ffb84d;
+    --cmr-flow-3: #ffe66d;
+    --cmr-flow-4: #7ae582;
+    --cmr-flow-5: #4cc9f0;
+    --cmr-flow-6: #a59bff;
+    --cmr-flow-7: #f0abfc;
+  }
+}
+
+.claude-mom-rainbow-title {
+  background-image: linear-gradient(
+    90deg,
+    var(--cmr-flow-1) 0%,
+    var(--cmr-flow-2) 14%,
+    var(--cmr-flow-3) 28%,
+    var(--cmr-flow-4) 42%,
+    var(--cmr-flow-5) 57%,
+    var(--cmr-flow-6) 71%,
+    var(--cmr-flow-7) 86%,
+    var(--cmr-flow-1) 100%
+  ) !important;
+  background-size: 200% 100% !important;
+  background-position: 0% 50%;
+  background-repeat: repeat-x !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  animation: claude-mom-rainbow-sidebar-flow 2.4s linear infinite !important;
+}
+
+.claude-mom-rainbow-title * {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .claude-mom-rainbow-title {
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .claude-mom-rainbow-title {
+    background-image: none !important;
+    color: CanvasText !important;
+    -webkit-text-fill-color: CanvasText !important;
+    animation: none !important;
+  }
+  .claude-mom-rainbow-title * {
+    color: CanvasText !important;
+    -webkit-text-fill-color: CanvasText !important;
+  }
+}

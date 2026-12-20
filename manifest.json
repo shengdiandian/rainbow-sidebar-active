@@ -1,0 +1,9 @@
+{
+  "id": "rainbow-sidebar-active",
+  "name": "运行中会话标题彩虹流光",
+  "version": "1.0.1",
+  "author": "ClaudeMom",
+  "description": "运行中或等待交互的侧栏会话标题显示彩虹流光，完成后自动恢复普通文字。",
+  "scripts": ["rainbow-sidebar-active.js"],
+  "styles": ["rainbow-sidebar-active.css"]
+}
